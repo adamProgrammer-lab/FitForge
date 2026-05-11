@@ -1,0 +1,6 @@
+@use '../dashboard/dashboard.page.scss';
+
+.exercise-grid {
+  display: grid;
+  gap: 12px;
+}

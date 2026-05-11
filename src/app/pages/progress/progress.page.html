@@ -1,0 +1,53 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Mi Progreso</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <div class="filters">
+    <ion-select [(ngModel)]="period" interface="popover" label="Período" labelPlacement="stacked">
+      <ion-select-option value="1m">1 mes</ion-select-option>
+      <ion-select-option value="3m">3 meses</ion-select-option>
+      <ion-select-option value="6m">6 meses</ion-select-option>
+    </ion-select>
+    <ion-select [(ngModel)]="exercise" interface="popover" label="Ejercicio" labelPlacement="stacked">
+      <ion-select-option value="press-banca">Press banca</ion-select-option>
+      <ion-select-option value="sentadilla">Sentadilla</ion-select-option>
+      <ion-select-option value="peso-muerto">Peso muerto</ion-select-option>
+    </ion-select>
+  </div>
+
+  <app-progress-chart
+    title="Volumen total"
+    subtitle="Toneladas levantadas por semana"
+    [points]="weeklyVolume"
+  ></app-progress-chart>
+
+  <app-progress-chart
+    class="chart-spacing"
+    title="Peso máximo por ejercicio"
+    subtitle="Preview de la gráfica que luego alimentará Chart.js"
+    [points]="benchProgress"
+  ></app-progress-chart>
+
+  <ion-grid class="summary-grid">
+    <ion-row>
+      <ion-col size="4">
+        <ion-card class="surface-card">
+          <ion-card-content><strong>12</strong><span>Entrenos</span></ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="4">
+        <ion-card class="surface-card">
+          <ion-card-content><strong>48h</strong><span>Tiempo</span></ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="4">
+        <ion-card class="surface-card">
+          <ion-card-content><strong>8.4t</strong><span>Volumen</span></ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

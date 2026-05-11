@@ -1,0 +1,7 @@
+{
+  "name": "fitForge",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

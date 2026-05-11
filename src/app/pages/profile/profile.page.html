@@ -1,0 +1,42 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Mi Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <ion-card class="surface-card">
+    <ion-card-content class="profile-card">
+      <ion-avatar>
+        <img src="https://ui-avatars.com/api/?name=Adam+Cazorla&background=0a0a0a&color=22c55e" alt="Avatar" />
+      </ion-avatar>
+      <div>
+        <h2>Adam Cazorla</h2>
+        <p>Nivel: Avanzado · Entrena: 2 años</p>
+        <div class="chip-row">
+          <ion-chip color="success">Fuerza</ion-chip>
+          <ion-chip color="success">Hipertrofia</ion-chip>
+          <ion-chip color="success">PPL</ion-chip>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-searchbar [(ngModel)]="search" placeholder="Buscar ejercicio..."></ion-searchbar>
+  <ion-select [(ngModel)]="muscleGroup" label="Grupo muscular" labelPlacement="stacked">
+    <ion-select-option value="pecho">Pecho</ion-select-option>
+    <ion-select-option value="espalda">Espalda</ion-select-option>
+    <ion-select-option value="piernas">Piernas</ion-select-option>
+  </ion-select>
+
+  <ion-list class="surface-list">
+    <ion-item *ngFor="let exercise of exerciseLibrary">
+      <ion-label>
+        <h3>{{ exercise.name }}</h3>
+        <p>{{ exercise.meta }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-button expand="block" fill="outline" routerLink="/exercises">Abrir biblioteca completa</ion-button>
+</ion-content>

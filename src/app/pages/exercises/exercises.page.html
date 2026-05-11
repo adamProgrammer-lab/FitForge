@@ -1,0 +1,11 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Biblioteca de ejercicios</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <div class="exercise-grid">
+    <app-exercise-card *ngFor="let exercise of exercises" [exercise]="exercise"></app-exercise-card>
+  </div>
+</ion-content>

@@ -1,0 +1,28 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Entrena</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <section class="section-header">
+    <p class="eyebrow">Constructor de rutinas</p>
+    <h1>Organiza tu semana y lanza una sesión al momento.</h1>
+  </section>
+
+  <ion-card class="surface-card" *ngFor="let routine of routines">
+    <ion-card-header>
+      <ion-card-title>{{ routine.name }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <div class="routine-meta">
+        <ion-badge color="success">{{ routine.exercises }} ejercicios</ion-badge>
+        <span>{{ routine.days }}</span>
+      </div>
+      <div class="button-row">
+        <ion-button [routerLink]="['/workout', routine.id]" color="success">Iniciar entrenamiento</ion-button>
+        <ion-button fill="outline" routerLink="/exercises">Ver ejercicios</ion-button>
+      </div>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

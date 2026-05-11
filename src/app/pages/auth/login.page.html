@@ -1,0 +1,30 @@
+<ion-header translucent="true">
+  <ion-toolbar>
+    <ion-title>FitForge</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="auth-page ion-padding">
+  <section class="auth-hero">
+    <p class="eyebrow">Proyecto personal</p>
+    <h1>Entrena con una app pensada para sesiones reales.</h1>
+    <p class="lede">Base de arquitectura lista para auth, rutinas, sesiones y progreso.</p>
+  </section>
+
+  <form [formGroup]="loginForm" class="auth-form">
+    <ion-item>
+      <ion-input formControlName="email" label="Email" labelPlacement="stacked"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-input
+        formControlName="password"
+        type="password"
+        label="Password"
+        labelPlacement="stacked"
+      ></ion-input>
+    </ion-item>
+    <ion-note>Demo lista para navegar mientras conectamos JWT real.</ion-note>
+    <ion-button expand="block" color="success" (click)="enterDemo()">Entrar a la demo</ion-button>
+    <ion-button expand="block" fill="clear" routerLink="/auth/register">Crear perfil base</ion-button>
+  </form>
+</ion-content>

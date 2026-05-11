@@ -1,0 +1,35 @@
+<ion-header translucent="true">
+  <ion-toolbar>
+    <ion-title>Crear perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="auth-page ion-padding">
+  <section class="auth-hero">
+    <p class="eyebrow">FitForge</p>
+    <h1>Prepara tu base antes de arrancar el entrenamiento.</h1>
+  </section>
+
+  <form [formGroup]="registerForm" class="auth-form">
+    <ion-item>
+      <ion-input formControlName="name" label="Nombre" labelPlacement="stacked"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-input formControlName="email" label="Email" labelPlacement="stacked"></ion-input>
+    </ion-item>
+    <ion-item>
+      <ion-select
+        formControlName="fitnessLevel"
+        label="Nivel"
+        labelPlacement="stacked"
+        interface="popover"
+      >
+        <ion-select-option value="principiante">Principiante</ion-select-option>
+        <ion-select-option value="intermedio">Intermedio</ion-select-option>
+        <ion-select-option value="avanzado">Avanzado</ion-select-option>
+      </ion-select>
+    </ion-item>
+    <ion-button expand="block" color="success" (click)="createProfile()">Continuar</ion-button>
+    <ion-button expand="block" fill="clear" routerLink="/auth/login">Ya tengo acceso</ion-button>
+  </form>
+</ion-content>

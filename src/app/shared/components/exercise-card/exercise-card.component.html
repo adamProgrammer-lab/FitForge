@@ -1,0 +1,10 @@
+<ion-card class="exercise-card">
+  <ion-card-content>
+    <div class="exercise-media">{{ exercise.name.charAt(0) }}</div>
+    <div class="exercise-copy">
+      <h3>{{ exercise.name }}</h3>
+      <p>{{ exercise.muscleGroup }} · {{ exercise.equipment || 'Peso libre' }}</p>
+      <ion-badge color="success">{{ exercise.difficulty }}</ion-badge>
+    </div>
+  </ion-card-content>
+</ion-card>

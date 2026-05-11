@@ -1,0 +1,35 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Pecho y Tríceps · 45m</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <p class="progress-label">Progreso del entreno</p>
+  <ion-progress-bar value="0.6" color="success"></ion-progress-bar>
+
+  <ion-card class="surface-card ion-margin-top">
+    <ion-card-content>
+      <h2>Press de banca</h2>
+      <ion-grid>
+        <ion-row class="table-head">
+          <ion-col>Serie</ion-col>
+          <ion-col>Peso</ion-col>
+          <ion-col>Reps</ion-col>
+        </ion-row>
+        <ion-row *ngFor="let set of sets">
+          <ion-col>{{ set.number }}</ion-col>
+          <ion-col>{{ set.weight }} kg</ion-col>
+          <ion-col>{{ set.reps }}</ion-col>
+        </ion-row>
+      </ion-grid>
+      <ion-button fill="outline">+ Añadir serie</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-badge color="warning" class="rest-badge">Descanso: 90 seg</ion-badge>
+  <p class="next-copy">Siguiente ejercicio: Fondos en paralelas (3x12)</p>
+
+  <ion-button expand="block" color="success">Ejercicio completado</ion-button>
+  <ion-button expand="block" color="primary">Finalizar entreno</ion-button>
+</ion-content>

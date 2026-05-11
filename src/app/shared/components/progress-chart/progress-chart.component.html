@@ -1,0 +1,17 @@
+<ion-card class="progress-card">
+  <ion-card-header>
+    <ion-card-title>{{ title }}</ion-card-title>
+    <p>{{ subtitle }}</p>
+  </ion-card-header>
+
+  <ion-card-content>
+    <div class="chart-columns">
+      <div class="bar-block" *ngFor="let point of points">
+        <div class="bar-track">
+          <div class="bar-fill" [style.height.%]="(point.value / maxValue) * 100"></div>
+        </div>
+        <span>{{ point.label }}</span>
+      </div>
+    </div>
+  </ion-card-content>
+</ion-card>

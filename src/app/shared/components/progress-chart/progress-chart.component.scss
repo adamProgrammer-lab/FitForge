@@ -1,0 +1,49 @@
+.progress-card {
+  background: linear-gradient(180deg, rgba(20, 20, 20, 0.98), rgba(12, 12, 12, 1));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  box-shadow: none;
+  margin: 0;
+}
+
+ion-card-header p {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.82rem;
+  margin: 6px 0 0;
+}
+
+.chart-columns {
+  align-items: end;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(32px, 1fr));
+  min-height: 180px;
+}
+
+.bar-block {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.bar-track {
+  align-items: end;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 999px;
+  display: grid;
+  height: 150px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.bar-fill {
+  align-self: end;
+  background: linear-gradient(180deg, #4ade80, #16a34a);
+  border-radius: 999px;
+  width: 100%;
+}
+
+.bar-block span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.76rem;
+}

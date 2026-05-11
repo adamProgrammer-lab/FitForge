@@ -1,0 +1,39 @@
+.exercise-card {
+  background: linear-gradient(180deg, rgba(24, 24, 27, 0.96), rgba(10, 10, 10, 0.98));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  box-shadow: none;
+  margin: 0;
+}
+
+ion-card-content {
+  align-items: center;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 44px 1fr;
+  padding: 14px;
+}
+
+.exercise-media {
+  align-items: center;
+  background: rgba(34, 197, 94, 0.16);
+  border-radius: 12px;
+  color: #86efac;
+  display: grid;
+  font-size: 1.2rem;
+  font-weight: 700;
+  height: 44px;
+  justify-items: center;
+  width: 44px;
+}
+
+.exercise-copy h3 {
+  font-size: 0.98rem;
+  margin: 0 0 4px;
+}
+
+.exercise-copy p {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 0.82rem;
+  margin: 0 0 8px;
+}

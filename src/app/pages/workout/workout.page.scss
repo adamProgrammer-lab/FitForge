@@ -1,0 +1,24 @@
+@use '../dashboard/dashboard.page.scss';
+
+.surface-card {
+  background: linear-gradient(180deg, rgba(19, 19, 19, 0.98), rgba(10, 10, 10, 1));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.progress-label,
+.next-copy {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.table-head {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-weight: 700;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+}
+
+.rest-badge {
+  margin: 12px 0;
+}

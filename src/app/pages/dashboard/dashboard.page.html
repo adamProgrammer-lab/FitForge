@@ -1,0 +1,65 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>FitForge</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="fitness-page ion-padding">
+  <section class="hero-copy">
+    <p class="eyebrow">Dashboard</p>
+    <h1>Buenos días, Adam.</h1>
+    <p>Resumen rápido del día, racha y puntos clave antes de entrenar.</p>
+  </section>
+
+  <ion-card class="hero-card">
+    <ion-card-content>
+      <div class="hero-row">
+        <div>
+          <span class="metric">🔥 Racha: 7 días</span>
+          <p>Último: Pecho y Tríceps · Hace 1 día</p>
+        </div>
+        <ion-badge color="success">En ritmo</ion-badge>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="surface-card">
+    <ion-card-header>
+      <ion-card-title>Hoy</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <h3>Lunes — Día de Pecho</h3>
+      <p>Rutina: Push Pull Legs</p>
+      <ion-button expand="block" color="success">Empezar entreno</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="surface-card">
+    <ion-card-header>
+      <ion-card-title>Mis rutinas</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-list lines="none">
+        <ion-item *ngFor="let routine of routines">
+          <ion-label>{{ routine }}</ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-label color="success">+ Crear nueva rutina</ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-grid class="records-grid">
+    <ion-row>
+      <ion-col size="6" *ngFor="let record of records">
+        <ion-card class="surface-card compact-card">
+          <ion-card-content>
+            <small>{{ record.label }}</small>
+            <h3>{{ record.value }}</h3>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

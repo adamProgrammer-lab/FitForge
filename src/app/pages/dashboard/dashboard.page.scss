@@ -1,0 +1,58 @@
+.fitness-page {
+  --background: #0a0a0a;
+  color: #f5f5f5;
+}
+
+.hero-copy {
+  margin: 8px 0 18px;
+}
+
+.eyebrow {
+  color: #22c55e;
+  font-size: 0.82rem;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+.hero-copy h1 {
+  font-size: 2rem;
+  margin: 0 0 8px;
+}
+
+.hero-copy p,
+.hero-row p,
+.surface-card p,
+.surface-card small {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.hero-card,
+.surface-card {
+  background: linear-gradient(180deg, rgba(19, 19, 19, 0.98), rgba(10, 10, 10, 1));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.hero-row {
+  align-items: start;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.metric {
+  color: #86efac;
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.records-grid {
+  padding: 0;
+}
+
+.compact-card h3 {
+  margin: 6px 0 0;
+}
